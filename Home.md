@@ -1,9 +1,9 @@
 Welcome to the **astrology** wiki!
 
 # What is that about?
-Here – lies the information about a specific method used to calculate the dates.
-If the constellation is visible at a sky meridian at the astronomical midnight,
-it can be stated as the sign of that date.
+Here – lies the information about a specific method to calculate the dates:
+if a constellation is visible at the sky meridian at the astronomical midnight – 
+it can be stated as the _sign_ of that date.
 
 ## Why is that created?
 Many signs are used now without the possibility of _seeing_ them, –
