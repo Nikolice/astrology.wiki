@@ -1,0 +1,1 @@
+[Social network “ВКонтакте”](https://vk.com/hc_sr_z_mivasogomby)
