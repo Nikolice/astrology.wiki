@@ -2,11 +2,11 @@ Welcome to the **astrology** wiki!
 
 # What is that about?
 Here – lies the information about a specific method to calculate the dates:
-if a constellation is visible at the sky meridian at the astronomical midnight – 
+if a constellation is visible at the sky **meridian** at the _astronomical_ midnight – 
 it can be stated as the _sign_ of that date.
 
 ## Why is that created?
-Many signs are used now without the possibility of _seeing_ them, –
+Many **signs** are used now without the possibility of _seeing_ them, –
 because the dates were chosen a long time ago
 (when it was correct);
 now – the dates are shifting, 
