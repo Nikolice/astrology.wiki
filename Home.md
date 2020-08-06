@@ -1,4 +1,4 @@
-Welcome to the **astrology **wiki!
+Welcome to the **astrology** wiki!
 
 # What is that about?
 Here – lies the information about a specific method used to calculate the dates.
