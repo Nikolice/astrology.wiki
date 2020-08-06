@@ -1,0 +1,2 @@
+Using the “[Stellarium](http://stellarium.org/)” – makes it possible to see the “[anti-solar point](https://en.wikipedia.org/wiki/Antisolar_point)”
+at the night sky, as it goes around by days from side to side. That's making the difference with [sidereal and tropical astrology](https://en.wikipedia.org/wiki/Sidereal_and_tropical_astrology).
